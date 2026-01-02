@@ -5,6 +5,9 @@
 ._*
 .Trashes
 
+# Claude memory
+.claude/
+
 # Editor directories and files
 .idea/
 .vscode/
